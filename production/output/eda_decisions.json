@@ -1,5 +1,5 @@
 {
-  "data_snapshot_date": "2026-12-04",
+  "data_snapshot_date": "2026-12-12",
   "land_property_types": [
     "Development Site",
     "Farm",
@@ -62,17 +62,17 @@
   "landsize_caps_by_type": {
     "House": 40500.0,
     "Vacant land": 202300.0,
-    "Rural": 1953292.0,
-    "Acreage / Semi-Rural": 1384714.0,
-    "Apartment / Unit / Flat": 5041.0,
-    "Townhouse": 751.0,
-    "New land": 8442.0,
+    "Rural": 1953109.0,
+    "Acreage / Semi-Rural": 1384623.0,
+    "Apartment / Unit / Flat": 5020.0,
+    "Townhouse": 758.0,
+    "New land": 8237.0,
     "Development Site": 45532.0,
     "Farm": 842160.0,
     "Villa": 263045.0,
-    "New House & Land": 2860.0,
+    "New House & Land": 2851.0,
     "New Apartments / Off the Plan": 2565.0,
-    "Block of Units": 3294.0,
+    "Block of Units": 3218.0,
     "Semi-Detached": 677.0,
     "Rural Lifestyle": 633408.0
   },
