@@ -1,10 +1,10 @@
 {
   "trained_on": "full Sold (train+val+test)",
-  "training_run_date": "2026-12-20 23:15:00",
-  "n_train": 105413,
-  "n_val": 22588,
-  "n_test": 22590,
-  "n_full": 150591,
+  "training_run_date": "2026-12-27 23:37:39",
+  "n_train": 105913,
+  "n_val": 22695,
+  "n_test": 22697,
+  "n_full": 151305,
   "hyperparameters": {
     "n_estimators": 661,
     "max_depth": 8,
@@ -17,13 +17,13 @@
     "verbosity": 0
   },
   "validation_metrics": {
-    "rmse_aud": 206398.64518865754,
-    "mape": 11.985863247569485,
-    "r2": 0.8610146161167473
+    "rmse_aud": 204244.5763355198,
+    "mape": 11.878933772527375,
+    "r2": 0.8607404105770744
   },
   "test_metrics": {
-    "rmse_aud": 260893.02678738185,
-    "mape": 12.856180987584503,
-    "r2": 0.843795348920394
+    "rmse_aud": 260816.48303514995,
+    "mape": 12.884392483969195,
+    "r2": 0.8457089927197727
   }
 }
